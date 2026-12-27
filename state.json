@@ -1,12 +1,12 @@
 {
-  "_heartbeat": "2026-12-27T11:41:12.103Z",
+  "_heartbeat": "2026-12-27T11:46:27.021Z",
   "Pisa": {
     "all": [
       "Own Scooter"
     ],
     "interesting": [],
-    "lastRun": "2026-12-27T11:41:37.301Z",
-    "lastError": null
+    "lastRun": "2026-12-27T11:46:35.236Z",
+    "lastError": "could not reach vehicle step"
   },
   "Viareggio": {
     "lastError": "\"Viareggio\" is not one of the 54 cities Just Eat operates in",
@@ -17,7 +17,7 @@
       "Own Scooter"
     ],
     "interesting": [],
-    "lastRun": "2026-12-27T11:41:58.103Z",
+    "lastRun": "2026-12-27T11:46:56.263Z",
     "lastError": null
   },
   "Trieste": {
