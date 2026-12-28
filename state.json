@@ -1,11 +1,11 @@
 {
-  "_heartbeat": "2026-12-28T00:50:52.472Z",
+  "_heartbeat": "2026-12-28T00:55:53.125Z",
   "Pisa": {
     "all": [
       "Own Scooter"
     ],
     "interesting": [],
-    "lastRun": "2026-12-28T00:51:15.648Z",
+    "lastRun": "2026-12-28T00:56:17.772Z",
     "lastError": null
   },
   "Viareggio": {
@@ -17,7 +17,7 @@
       "Own Scooter"
     ],
     "interesting": [],
-    "lastRun": "2026-12-28T00:51:35.927Z",
+    "lastRun": "2026-12-28T00:56:39.052Z",
     "lastError": null
   },
   "Trieste": {
